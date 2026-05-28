@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Media (no versionar archivos pesados)
+samples/*.mp4
+samples/*.wav
+samples/*.mov
+*.tmp
+
+# Entorno
+.env
+.DS_Store
